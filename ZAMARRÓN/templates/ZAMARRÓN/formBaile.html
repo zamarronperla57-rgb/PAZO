@@ -25,7 +25,8 @@
             </ul>
         </nav>
     </header>
-  <form method="POST"></form>
+    <form action="{% url 'baile' %}" method="POST">
+    {% csrf_token %}
   <label>¿Te gusta bailar?</label>
   <input type="checkbox" name="¿Te gusta bailar?" value="Si" required>Si
   <input type="checkbox" name="¿Te gusta bailar?" value="No" required>No
@@ -51,5 +52,13 @@
   <label>¿Qué edad tienes?</label>
   <input type="number" name="¿Qué edad tienes?" min="7" max="65" placeholder="Selecciona tu edad" required><br>
   <label>¿En qué fecha te gustaría empezar tus clases?</label>
-  <input type="date" name="¿En qué fecha te gustaría empezar tus clases?" placeholder="Escribe la fecha"
+  <input type="date" name="¿En qué fecha te gustaría empezar tus clases?" placeholder="Escribe la fecha">
+   
+  <button type="sumbit" class="per">guardar </button>
+  <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Creado por Perla Zamarrón.</p>
+    </footer>
 
+</body>
+</html>

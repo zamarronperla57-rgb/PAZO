@@ -65,7 +65,7 @@ footer {
 }
 form{
     background-color:#c184aa;
-    width: 75px;
+    width: 75%;
     margin: 30px auto;
     padding: 20px;
     border-radius: 10px;
@@ -86,4 +86,11 @@ button{
 }
 label{
     background-color: #c184aa;
+}
+.per{
+    background-color: peachpuff;
+    color: rgb(83, 20, 52);
+    padding:10px ;
+    border: none;
+    width: 67%;
 }

@@ -26,16 +26,26 @@
         </nav>
     </header>
 
-    <form method="POST">
-        <label>Nombre:</label>
-        </label><input type="text" name="Nombre" placeholder="Escribe tu nombre.">
-        <label>Apellido paterno</label>
-        <input type="text" name="Apellido Paterno" placeholder="Escribe tu Apellido."required>
-        <label>Apellido materno</label>
-        <input type="text" name="Apellido materno" placeholder="Escribe tu Apellido.">
-        <label>Edad:</label>
-        <input type="number" name="Edad" min="14" max="25" required>
-    </form>
+    <form action="{% url 'registro' %}" method="POST">
+    {% csrf_token %}
+    <label>Nombre:</label>
+    <input type="text" name="Nombre" placeholder="escribe tu nombre.." required>
+    <label>Apellido_Paterno:</label>
+    <input type="text" name="Apellido_Paterno" placeholder="escribe tu apellido paterno" required>
+    <label>Apellido_Materno:</label>
+    <input type="text" name="Apellido_Materno" placeholder="escribe tu apellido materno" >
+    <label>Edad:</label>
+    <input type="number" name="Edad" min="14" max="25"  placeholder="escribe tu edad.." required>
+    <label>Genero:</label>
+    <input type="radio" name="Genero" value="femenino">Femenino
+    <input type="radio" name="Genero" value="Masculino">Masculino<br><br>
+    <label>Intereses:</label>
+    <input type="checkbox" name="Intereses" value="Futbol">Futbol
+    <input type="checkbox" name="Intereses" value="Musica">Musica
+    <input type="checkbox" name="Intereses" value="Video juegos">Video juegos
+    <input type="checkbox" name="Intereses" value="Salir a pasear">Salir a pasear
+
+    <button type="sumbit">guardar </button>
     <!-- PIE DE PÁGINA -->
     <footer>
         <p>Creado por Perla Zamarrón.</p>

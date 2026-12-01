@@ -26,6 +26,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.inicio),
     path('inicio', views.inicio),
-    path('registro', views.registro),
-    path('Baile', views.Baile),
+    path('registro', views.registro, name='registro'),
+    path('Baile', views.Baile, name='baile'),
 ]
